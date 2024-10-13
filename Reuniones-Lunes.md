@@ -12,3 +12,4 @@ Bitácora Reunión lunes 8 de Octubre.
    - Diego: Diseño de las vistas de la interfaz para un coleccionista
    - Juan: Diseño de las vistas de la interfaz para un invitado
    - Andrés: Wireframe de la UI
+- El equipo decidió reunirse el sábado para estimar las historias de usuario
