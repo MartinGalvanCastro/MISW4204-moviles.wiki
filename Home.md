@@ -10,9 +10,12 @@
 | Diego Fonseca | da.fonseca@uniandes.edu.co        |
 | Juan Lopez Motta | ja.lopezm123@uniandes.edu.co        |
 
+----
 
 ### Horario de Reunion
 - Lunes - Entre 7:30PM a 8:00PM
+
+---
 
 ### Acuerdos:
 • Se organizarán sesiones Pair Programming al menos una vez a la semana 
@@ -32,6 +35,8 @@ más rápido posible, para buscar acciones con el fin de mitigar este retraso
 • Cada miembro del equipo utilizará los canales de comunicación acordados
 (Discord y Whatsapp) para reportar diariamente los avances y cualquier 
 obstáculo que afecte el desarrollo de sus tareas.
+
+---
 
 ### Metodología de Trabajo:
 • Al comienzo de cada “sprint” de entregables, el equipo se va a reunir para 
