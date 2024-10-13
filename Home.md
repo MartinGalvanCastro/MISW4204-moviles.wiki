@@ -15,6 +15,15 @@
 ### Horario de Reunion
 - Lunes - Entre 7:30PM a 8:00PM
 
+
+- Sesiones de Pair Programming: 
+| Dia | Hora |
+|-----|------|
+| Miercoles | 8:30-9:30 |
+| Sabado | 8:00-9:00 |
+| Domingo | 9:00 - 11:00 |
+
+
 ---
 
 ### Acuerdos:
