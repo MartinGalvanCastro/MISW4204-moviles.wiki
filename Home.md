@@ -16,7 +16,8 @@
 - Lunes - Entre 7:30PM a 8:00PM
 
 
-- Sesiones de Pair Programming: 
+- Sesiones de Pair Programming
+
 | Dia | Hora |
 |-----|------|
 | Miercoles | 8:30-9:30 |
