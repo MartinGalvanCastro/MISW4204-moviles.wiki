@@ -1,4 +1,4 @@
-Bitácora Reunión lunes 8 de Octubre.
+Bitácora Primera Reunión de Equipo
 
 - El equipo decidió mantener los acuerdos que han mantenido en las anteriores materias debido a los excelentes resultados que se han tenido en el semestre
 - El equipo decidió comenzar la reunión a las 7:40 PM debido a que fue la hora que mejor coincidió para todos. El equipo se reunió por Discord, según lo acordado en los acuerdos y metodología del grupo
