@@ -20,3 +20,5 @@
 - Se terminó de hacer el set up inicial del proyecto, incluyendo la navegación básica de la app y la carga del esqueleto de algunas vistas
 - El Equipo decidió reunirse el sábado para revisar detalles finales de la entrega, teniendo en cuenta la retroalimentación que se vaya a dar a lo largo de la semana 
 - Debido a que Diego no aviso que llegaba tarde, debe una invitación al grupo en Andino
+Evidencia Reunion:
+![image](https://github.com/user-attachments/assets/55f12068-79cb-461a-9d8b-c82e6a3b2f48)
