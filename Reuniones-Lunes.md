@@ -1,4 +1,4 @@
-Bitácora Primera Reunión de Equipo
+## Bitácora Primera Reunión de Equipo
 
 - El equipo decidió mantener los acuerdos que han mantenido en las anteriores materias debido a los excelentes resultados que se han tenido en el semestre
 - El equipo decidió comenzar la reunión a las 7:40 PM debido a que fue la hora que mejor coincidió para todos. El equipo se reunió por Discord, según lo acordado en los acuerdos y metodología del grupo
@@ -13,3 +13,10 @@ Bitácora Primera Reunión de Equipo
    - Juan: Diseño de las vistas de la interfaz para un invitado
    - Andrés: Wireframe de la UI
 - El equipo decidió reunirse el sábado para estimar las historias de usuario
+
+## Bitácora Lunes 14 de Octubre:
+- El Equipo comenzó su reunión a las 7:40 PM
+- El Equipo hizo una revisión inicial sobre los ítems que falten para la entrega de `Inception`
+- Se terminó de hacer el set up inicial del proyecto, incluyendo la navegación básica de la app y la carga del esqueleto de algunas vistas
+- El Equipo decidió reunirse el sábado para revisar detalles finales de la entrega, teniendo en cuenta la retroalimentación que se vaya a dar a lo largo de la semana 
+- Debido a que Diego no aviso que llegaba tarde, debe una invitación al grupo en Andino
