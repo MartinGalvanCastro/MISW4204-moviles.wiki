@@ -13,7 +13,7 @@ Vinilos es una aplicación que permite compartir información relacionada con á
 
 ### Diagrama de Arquitectura:
 
-![image](https://github.com/user-attachments/assets/2c8bb940-aedd-4a92-9dbe-84fedab145ce)
+![image](https://github.com/user-attachments/assets/f0fc6b7b-07f4-4c8d-9c54-807c80087d26)
 
 Este diagrama de contexto contempla solo las funcionalidades con las que cuenta esta versión de la App. La explicación detalla del diagrama se encuentra en [Diseño Arquitectonico](Diseño-Arquitectonico)
 
