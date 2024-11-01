@@ -26,7 +26,3 @@ La **inyección de dependencias** se maneja mediante **Hilt**, lo que facilita l
 
 - Las dependencias entre las vistas y los ViewModels, y entre estos y los repositorios, están claramente definidas y gestionadas.
 - Se garantiza que cada componente esté correctamente inicializado en cualquier punto del ciclo de vida de la aplicación, mejorando la modularidad y escalabilidad.
-
-## Pendientes de Implementación
-
-Los elementos representados en color naranja están pendientes de implementación. Actualmente, el **ViewModel se conecta directamente al servicio de red** debido a que no es necesario aún el uso de una fuente de datos local. En etapas futuras, se añadirá esta funcionalidad, integrando la fuente de datos local a través del repositorio para almacenar y recuperar datos de manera eficiente y fuera de línea cuando sea necesario.
