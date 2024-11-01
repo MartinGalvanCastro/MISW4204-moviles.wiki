@@ -25,9 +25,7 @@ Este diagrama de contexto contempla solo las funcionalidades con las que cuenta 
 ![image](https://github.com/user-attachments/assets/89607b8d-0e93-4b3e-bef7-2b99f0e37fbc)
 
 ### Modelo de Datos
-![image](https://github.com/user-attachments/assets/6cfa72a4-4df6-4c0f-8017-81cfce355b8d)
-Este diagrama de datos contempla solo las funcionalidades con las que cuenta esta versión de la App.
-
+![image](https://github.com/user-attachments/assets/a970f59f-3323-4c78-8d86-93f486458cc9)
 ### Modelo de GUI:
 
 El modelo de GUI de la app completa es este:
