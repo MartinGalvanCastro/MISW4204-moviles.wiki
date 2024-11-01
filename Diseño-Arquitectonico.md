@@ -1,4 +1,8 @@
-![image](https://github.com/user-attachments/assets/2c8bb940-aedd-4a92-9dbe-84fedab145ce)
+## Diagrama de Paquetes:
+![image](https://github.com/user-attachments/assets/3ea3ec01-5583-4576-9a58-4ce61ebbd4a8)
+
+## Diagrama de Arquitectura:
+![image](https://github.com/user-attachments/assets/a50e62ef-9c99-4eae-9ecb-ac943f6e2263)
 
 El diseño de la arquitectura sigue el patrón **MVVM (Model-View-ViewModel)**, donde:
 
