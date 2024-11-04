@@ -67,8 +67,32 @@ A continuación se muestra un pequeño detalle de los resultados de las pruebas:
 ![image](https://github.com/user-attachments/assets/dc72257f-7376-4f25-9f18-ce2a6f3bbf3e)
 
 ## Pruebas E2E manuales
-Se realizaron pruebas manueles desde la API 22 hasta la API 26, como evidencia se comparte a continuación las evidencias generadas para cada prueba.
+Se realizaron pruebas manueles desde la API 22 hasta la API 26 desde el IDE de Android Studio, haciendo uso de emuladores virtuales. Como resultado todas las APIs funcionaran de manera correcta en cuanto a flujo y redireccionamiento entre Entities, los únicos casos en los que se pudo encontrar algo extraño fueron en las APIs 22 y 23 en las cuales algunas imágenes no se visualizaron correctamente por lo que se generaba una imagen por defecto, esto según la documentación oficial se debe a que para las APIs mencionadas se requieren de permisos para algunas imagenes contenidas en respuestas del back, de resto todo se ejecutó correctamente. A continuación se comparte las evidencias generadas para cada prueba.
 
+NOTA: La marca de agua CLIP.COM de los videos se debe a que se debieron comprimir para poder ser cargados en la Wiki
+
+
+  ## API 22
+
+https://github.com/user-attachments/assets/601b8d81-21fc-4275-9c59-3a1478a265c7
+
+  ## API 23
+
+https://github.com/user-attachments/assets/c0b656fa-d969-4d9c-bc67-d1f86ad713e6
+
+  ## API 24
+
+https://github.com/user-attachments/assets/2c1651ea-c930-4cdf-a730-807359fa0e5f
+
+
+  ## API 25
+
+https://github.com/user-attachments/assets/b033bfec-77b3-43d3-87b7-04fea0f06860
+
+
+  ## API 26
+
+https://github.com/user-attachments/assets/3812b678-3e19-4988-b90e-360188920b87
 
 
 
