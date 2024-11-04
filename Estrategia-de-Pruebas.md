@@ -66,6 +66,11 @@ A continuación se muestra un pequeño detalle de los resultados de las pruebas:
 
 ![image](https://github.com/user-attachments/assets/dc72257f-7376-4f25-9f18-ce2a6f3bbf3e)
 
+## Pruebas E2E manuales
+Se realizaron pruebas manueles desde la API 22 hasta la API 26, como evidencia se comparte a continuación las evidencias generadas para cada prueba.
+
+
+
 
 
 
