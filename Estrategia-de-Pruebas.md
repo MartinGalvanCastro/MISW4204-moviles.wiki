@@ -41,6 +41,12 @@ Para el presupuesto, se cuentan con 300 créditos mensuales de la plataforma Bit
 | Rama de Desarollo | Rama Develop | Test Unitarios |
 | Rama Develop | Rama Master | Test E2E |
 
+## Distribución de Esfuerzo
+* Semana 3 - 4
+    * Tareas:
+      Configuración inicial del proyecto para realizar las pruebas, creación y ejecución de pruebas unitarias y creación y ejecución de pruebas E2E para las historias de usuario asignadas al sprint
+    * Esfuerzo Humano: 24 horas (6 horas/persona) en la implementación y ejecución de pruebas automatizadas
+
 ## TNT
 | Nivel | Tipo | Técnica | Objetivo |
 |-------|------|---------|----------|
