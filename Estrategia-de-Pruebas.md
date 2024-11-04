@@ -62,7 +62,10 @@ Para el presupuesto, se cuentan con 300 créditos mensuales de la plataforma Bit
 
 Tanto de las pruebas automatizadas E2E como de las manuales E2E que se llevaron a cabo se obtuvieron los resultados esperados, por tanto, no hay issues que reportar. Sin embargo, cabe destacar que las pruebas automatizadas solo se pueden ejecutar con una API de Android mayor o igual a la 26, por tanto, para simular las pruebas E2E automatizadas para Android Lollipop (API 21-22) se tuvieron que realizar de forma manual.
 
-A continuación se muestra un pequeño detalle de los resultados de las pruebas
+A continuación se muestra un pequeño detalle de los resultados de las pruebas:
+
+![image](https://github.com/user-attachments/assets/dc72257f-7376-4f25-9f18-ce2a6f3bbf3e)
+
 
 
 
