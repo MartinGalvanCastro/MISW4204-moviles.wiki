@@ -1,6 +1,6 @@
 ## Continuación plan de pruebas
 
-Adicional al plan de pruebas diseñado anteriormente, se agregaron dos nuevos escenarios:
+Adicional al plan de pruebas diseñado anteriormente, se agregaron las siguientes pruebas:
 
 ## TNT
 | Nivel | Tipo | Técnica | Objetivo |
