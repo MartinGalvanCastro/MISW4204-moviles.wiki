@@ -8,4 +8,4 @@
 | martes  | Retrospectiva y alineación de trabajo de la semana |
 | miércoles | Pair Programming |
 | jueves | Pair Programming |
-| viernes | despliegue
+| sabado | Generacion APK
