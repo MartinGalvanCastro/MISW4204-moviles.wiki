@@ -10,10 +10,11 @@
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - ## Sprint 2
   - ### [Bitácora Reuniones](Bitacora-Reuniones-S2)
-  - ### [Retro Inception](Retro-Inception-S2)
+  - ### [Retro Sprint 1](Retro-Inception-S2)
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico-S2)
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S2)
   - ### [Micro-Optimizaciones](Micro-Optimizaciones-S2)
+  - ### [Perfilamiento](Perfilamiento-S2)
 - ## Sprint 3
   - ### [Bitácora Reuniones](Bitacora-Reuniones-S3)
   - ### [Retro Inception](Retro-Inception-S3)
