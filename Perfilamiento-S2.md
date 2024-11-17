@@ -20,6 +20,12 @@ Para realizar el perfilamiento, se hizo un recorrido por la app usando todas las
 
 ![image](https://github.com/user-attachments/assets/d9453d9a-1ff1-4e21-a001-63201ae4efec)
 
+### Galaxy S24
+
+### Profiler
+![image](https://github.com/user-attachments/assets/10d35994-66c7-4e39-9e54-68ba910bd19b)
+
+
 ### Layout Inspector
 
 | Vista | Inspección |
