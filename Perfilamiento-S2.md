@@ -25,6 +25,12 @@ Para realizar el perfilamiento, se hizo un recorrido por la app usando todas las
 ### Profiler
 ![image](https://github.com/user-attachments/assets/10d35994-66c7-4e39-9e54-68ba910bd19b)
 
+### Pixel 9 Pro - Virtual
+
+### Profiler
+![image](https://github.com/user-attachments/assets/5f4d640c-6e3a-4076-840c-5dddd811bd67)
+
+
 
 ### Layout Inspector
 
