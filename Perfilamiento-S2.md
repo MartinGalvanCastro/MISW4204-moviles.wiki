@@ -60,3 +60,7 @@ Además de esto, podemos ver que se presentan pocas recomposiciones en las vista
 ### Pixel 9 Pro - Virtual
 ![image](https://github.com/user-attachments/assets/85444ad3-7e62-44df-84ac-8e0438a8662f)
 
+## Resultados de los perfilamientos
+
+Haciendo la comparativa entre las diferencias antes y después de las micro optimizaciones, se nota una clara diferencia en el uso del procesador, especialmente cuando inicia la app y cuando se hace alguna petición al backend, dicha diferencia es bastante notoria en el dispositivo virtual que usamos (Pixel 9 Pro), donde se pasó de un pico del 90% al 60% de uso de CPU al iniciar la app, por parte de los dispositivos físicos la diferencia no es tan notoria, pero sí hay una mejora de cerca del 5% que no se puede apreciar muy bien en las gráficas. Por otro lado la carga a la RAM fue bastante similar para ambos casos, sin embargo, si se tuvo una pequeña mejora en el uso de la RAM para el caso de las micro optimizaciones
+
