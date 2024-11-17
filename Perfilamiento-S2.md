@@ -48,3 +48,7 @@ Además de esto, podemos ver que se presentan pocas recomposiciones en las vista
 
 ### Galaxy S24
 ![image](https://github.com/user-attachments/assets/9ad2a811-aa4a-47d7-b7c5-3791b19359d2)
+
+### Pixel 9 Pro - Virtual
+![image](https://github.com/user-attachments/assets/85444ad3-7e62-44df-84ac-8e0438a8662f)
+
