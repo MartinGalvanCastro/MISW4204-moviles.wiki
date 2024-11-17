@@ -6,6 +6,8 @@ Con el fin de optimizar el uso de red y mejorar el desempeño de la aplicación,
 | Referencia | CPU | GPU | RAM [GB] | Tipo |
 | ---------- | --- | ----| --- |  ---- |
 | Moto e13   | ocho núcleos 2xA75.1 + 6xA55.1 de 1,6 GHz    | ARM Mali-G57 MP1 de 650 MHz   | 2   |  Fisico |
+| Galaxy S24   | Exynos 2400 1x3.21GHz ARM Cortex + X4 +2x2.9GHz ARM Cortex + A720 +3x2.59GHz ARM Cortex + A720+4x1.96GHz ARM Cortex + A520 | Xclipse 940   | 8   |  Fisico |
+| Pixel 9 Pro   | Multi Core CPU - 4 Nucleos    | -----   | 2   |  Virtual |
 
 
 
