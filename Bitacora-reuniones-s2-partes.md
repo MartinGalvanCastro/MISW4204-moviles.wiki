@@ -1,0 +1,1 @@
+Para este sprint número 2 se aplicaron 2 reuniones para llevar seguimiento de los avances y posibles stoppers.
