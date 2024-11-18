@@ -9,7 +9,7 @@
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico)
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - ## Sprint 2
-  - ### [Bitácora Reuniones]
+  - ### [Bitácora Reuniones](Bitacora-reuniones-s2-partes)
     - ### [Bitácora Reuniones](Bitacora-Reuniones-S2)
     - ### [Bitácora Reuniones](Bitacora-Reuniones-S3)
   - ### [Retro Sprint 1](Retro-Inception-S2)
