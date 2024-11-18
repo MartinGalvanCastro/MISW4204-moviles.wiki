@@ -1,3 +1,21 @@
+## Aplicación Bajo Pruebas
+- Nombre App: Vinilos App
+- Versión: 2.0.0
+- Descripción: 
+
+Vinilos es una aplicación que permite compartir información relacionada con álbumes musicales y los artistas musicales. En esta los usuarios pueden interactuar para completar la información de un álbum específico, guardar sus álbumes favoritos, y dar su opinión sobre diferentes álbumes
+
+### Funcionalidades Core:
+  - Ingresar como un invitado a la aplicación
+  - Visualizar el listado de álbumes
+  - Ver la información detallada de un álbum
+  - Visualizar listado de artistas y bandas
+  - Visualizar detalle de artistas y bandas
+  - Visualizar listado de coleccionistas
+ 
+
+### Diagrama de Arquitectura:
+
 ## Continuación plan de pruebas
 
 Adicional al plan de pruebas diseñado anteriormente, se agregaron las siguientes pruebas:
