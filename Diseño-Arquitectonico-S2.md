@@ -1,14 +1,14 @@
 ## Diagrama de Paquetes:
-![diagram-2432566590468241427](https://github.com/user-attachments/assets/831fac39-be95-4058-8a06-77f4d9964eef)
+![image](https://github.com/user-attachments/assets/0cb2ce06-43c1-4f7f-a1c4-58f08bc72423)
 
 ## Diagrama de Arquitectura:
-![image](https://github.com/user-attachments/assets/d9fdbc0d-3f93-44d7-8681-0aa86da2fd67)
+![image](https://github.com/user-attachments/assets/2e367982-9b09-4df1-9353-db65a339a193)
 
 ## Diagrama de Clases:
 
 Para el diagrama de clases, solo se incluyen las estructuras de codigo que sean clases, ya que los `@Composables` son funciones
 
-![image](https://github.com/user-attachments/assets/79cee761-80eb-4b60-b566-0332c19f61bc)
+![image](https://github.com/user-attachments/assets/521716ca-0893-4c35-839c-9aadfea37ac3)
 
 
 El diseño de la arquitectura sigue el patrón **MVVM (Model-View-ViewModel)**, donde:
@@ -36,4 +36,4 @@ La **inyección de dependencias** se maneja mediante **Hilt**, lo que facilita l
 
 ## Manejo de escenarios fuera de linea
 
-Para el manejo de escenarios fuera de línea, se guardaran unas pocas instancias de datos dentro de la base de datos local del teléfono, para asegurar que no se use demasiada memoria y tener una manera de evitar posibles ARN por falta de conexión o vistas vacías
+Para el manejo de escenarios fuera de línea, se guardara la información dentro de un Caché ULR. Este tiene una política de retención de 12 horas, o en caso de que se haga un `POST` se invalidan los caches. Se definió como estrategia para data fetching en todos los endpoints de `Cache First`
