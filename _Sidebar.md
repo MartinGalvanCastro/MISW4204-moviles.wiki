@@ -9,15 +9,16 @@
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico)
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - ## Sprint 2
-  - ### [Bitácora Reuniones](Bitacora-Reuniones-S2)
+  - ### [Bitácora Reuniones]
+    - ### [Bitácora Reuniones](Bitacora-Reuniones-S2)
+    - ### [Bitácora Reuniones](Bitacora-Reuniones-S3)
   - ### [Retro Sprint 1](Retro-Inception-S2)
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico-S2)
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S2)
-    - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S2)
   - ### [Micro-Optimizaciones](Micro-Optimizaciones-S2)
   - ### [Perfilamiento](Perfilamiento-S3)
 - ## Sprint 3
   - ### [Bitácora Reuniones](Bitacora-Reuniones-S3)
   - ### [Retro Inception](Retro-Inception-S3)
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico-S3)
-  - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S3)
+  - ### [Estrategia de Pruebas]
