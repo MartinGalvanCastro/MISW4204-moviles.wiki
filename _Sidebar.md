@@ -19,4 +19,4 @@
   - ### [Retro Inception](Retro-Inception-S3)
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico-S3)
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S3)
-  - ### [Perfilamiento](Estrategia-de-Pruebas-S3)
+  - ### [Perfilamiento](Perfilamiento-S3)
