@@ -37,3 +37,7 @@ La **inyección de dependencias** se maneja mediante **Hilt**, lo que facilita l
 ## Manejo de escenarios fuera de linea
 
 Para el manejo de escenarios fuera de línea, se guardara la información dentro de un Caché ULR. Este tiene una política de retención de 12 horas, o en caso de que se haga un `POST` se invalidan los caches. Se definió como estrategia para data fetching en todos los endpoints de `Cache First`
+
+## Manejo de ANR's
+
+Para evitar errores de ANR's, se decidió usar las cortinas de Kotlin y funciones suspendidas. Dependiendo del tipo de operación se definía un `Dispatcher` específico. En caso se fueran operaciones de consulta al caché o a la API se usaba `Dispatcher.IO`, en caso de que fueran operaciones relacionadas con un cómputo sobre un conjunto de datos como los filtrados se usó el `Dispatcher.Default` 
