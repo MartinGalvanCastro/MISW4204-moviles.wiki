@@ -53,6 +53,8 @@ Además de esto, podemos ver que se presentan pocas recomposiciones en las vista
 ## Perfilamiento Después de las Micro Optimizaciones
 
 ### Moto e13
+![image](https://github.com/user-attachments/assets/da55c976-8afd-43ae-9cfb-198309af6cbc)
+
 
 ### Galaxy S24
 ![image](https://github.com/user-attachments/assets/9ad2a811-aa4a-47d7-b7c5-3791b19359d2)
