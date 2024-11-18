@@ -10,8 +10,8 @@
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - ## Sprint 2
   - ### [Bitácora Reuniones](Bitacora-reuniones-s2-partes)
-    - ### [Bitácora Reuniones](Reunion-1-s2)
-    - ### [Bitácora Reuniones](Reunion-2-s2)
+    - ### [Reunion 1](Reunion-1-s2)
+    - ### [Reunion 2](Reunion-2-s2)
   - ### [Retro Sprint 1](Retro-Inception-S2)
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico-S2)
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S2)
