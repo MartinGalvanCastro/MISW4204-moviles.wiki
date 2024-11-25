@@ -16,7 +16,7 @@
   - ### [Micro-Optimizaciones](Micro-Optimizaciones-S2)
   - ### [Perfilamiento](Perfilamiento-S2)
 - ## Sprint 3
-  - ### [Bitácora Reuniones](Bitacora-Reuniones-S3)
+  - ### [Bitácora Reuniones](Reunion-3-s2)
   - ### [Retro Inception](Retro-Inception-S3)
   - ### [Diseño Arquitectónico](Diseño-Arquitectonico-S3)
   - ### [Estrategia de Pruebas]
