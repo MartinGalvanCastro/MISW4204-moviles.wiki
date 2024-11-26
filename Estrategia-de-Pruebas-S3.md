@@ -47,3 +47,8 @@ Para el presupuesto, se cuentan con 300 créditos mensuales de la plataforma Bit
 ## Continuación plan de pruebas
 
 Adicional al plan de pruebas diseñado anteriormente, se agregaron las siguientes pruebas:
+
+
+
+## Resultados 
+![image](https://github.com/user-attachments/assets/da58fca0-4d45-40a1-81f5-a2d51c4517ae)
