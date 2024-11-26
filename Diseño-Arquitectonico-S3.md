@@ -1,1 +1,1 @@
-![Diagrama en blanco - Página 1](https://github.com/user-attachments/assets/0f1e43f5-868e-4ec9-bc6c-7f5f80ce56d2)
+![Diagrama en blanco - Página 1 (2)](https://github.com/user-attachments/assets/3da5f255-85bc-4434-8308-4b2be11cbc33)
