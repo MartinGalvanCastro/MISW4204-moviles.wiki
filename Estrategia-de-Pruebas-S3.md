@@ -1,20 +1,49 @@
-## Continuación plan de pruebas final
+## Aplicación Bajo Pruebas
+- Nombre App: Vinilos App
+- Versión: 2.0.0
+- Descripción: 
 
-Como estrategia adicional al plan de pruebas definidos en el sprint 1 y 2 se adiciona el perfilamiento de la App en Android, esto con el fin de detectar problemas de consumo de recursos de manera automatizada.
+Vinilos es una aplicación que permite compartir información relacionada con álbumes musicales y los artistas musicales. En esta los usuarios pueden interactuar para completar la información de un álbum específico, guardar sus álbumes favoritos, y dar su opinión sobre diferentes álbumes
 
-Para el monitoreo de los recursos utilizados por la app, se va a aplicar en los siguientes dispositivos.
+### Funcionalidades Core:
+  - Ingresar como un invitado a la aplicación
+  - Visualizar el listado de álbumes
+  - Ver la información detallada de un álbum
+  - Visualizar listado de artistas y bandas
+  - Visualizar detalle de artistas y bandas
+  - Visualizar listado de coleccionistas
+ 
 
-## Dispositivos 
-| Referencia | CPU | GPU | RAM [GB] | Tipo |
-| ---------- | --- | ----| --- |  ---- |
-| Moto e13   | ocho núcleos 2xA75.1 + 6xA55.1 de 1,6 GHz    | ARM Mali-G57 MP1 de 650 MHz   | 2   |  Fisico |
-| Galaxy S24   | Exynos 2400 1x3.21GHz ARM Cortex + X4 +2x2.9GHz ARM Cortex + A720 +3x2.59GHz ARM Cortex + A720+4x1.96GHz ARM Cortex + A520 | Xclipse 940   | 8   |  Fisico |
-| Pixel 9 Pro   | Multi Core CPU - 4 Nucleos    | -----   | 2   |  Virtual |
+### Diagrama de Arquitectura:
+![image](https://github.com/user-attachments/assets/43368083-7224-4726-827f-1673232fcffb)
 
+### Diagrama de Contexto:
 
-Para este caso solo se hizo en un dispositivo físico porque el equipo no cuenta con mas equipos Android y los otros dos con dispositivos virtuales. 
+  - Actores: Usuario Invitado
+  - Sistemas Externos: No se cuenta con ningún sistema externo
 
-## Plan de Pruebas
-- Para ambos casos (fisico y virtual) se aplicaría la misma prueba, es decir, a ambos se les va a correr la prueba de monitoreo aplicada desde el IDE de Android Studio.
-- Según los resultados de la prueba debe obtener diferentes metricas como batería, procesamiento y memoria. 
-- Basado en esto comparamos los resultados.
+![image](https://github.com/user-attachments/assets/89607b8d-0e93-4b3e-bef7-2b99f0e37fbc)
+
+### Modelo de Datos
+![image](https://github.com/user-attachments/assets/88567d59-cdcb-45ae-9afc-224ab1994bb9)
+### Modelo de GUI:
+
+El modelo de GUI de la app completa es este:
+[Modelo GUI](https://www.figma.com/design/AweiNGdEKjYWpv6YchuQDU/VinilosApp?node-id=23-233&node-type=frame&t=MsyrKxRqkf1XsG16-0)
+
+## Presupuesto de pruebas
+Para el presupuesto, se cuentan con 300 créditos mensuales de la plataforma Bitrise para ejecutar las pruebas. Para hacer uso de los creditos se definio el siguiente flujo de trabajo:
+| Rama Origen | Rama Destino | Test Ejecutados |
+| ----------- | ------------ | --------------- |
+| Rama de Desarollo | Rama Develop | Test Unitarios |
+| Rama Develop | Rama Master | Test E2E |
+
+## Distribución de Esfuerzo
+* Semana 7 - 8
+    * Tareas:
+      Generar nuevos escenarios de pruebas E2E para las nuevas historias. Generar pruebas de rendimiento de la aplicación para identificar cuellos de botella, manejo de ANRs y manejo adecuado de memoria
+    * Esfuerzo Humano: 24 horas (6 horas/persona) en la implementación y ejecución de pruebas automatizadas
+
+## Continuación plan de pruebas
+
+Adicional al plan de pruebas diseñado anteriormente, se agregaron las siguientes pruebas:
