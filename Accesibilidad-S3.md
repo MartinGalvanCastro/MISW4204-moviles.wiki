@@ -1,0 +1,33 @@
+## Los cambios para solucionar los errores de accesibilidad encontrados se encuentran en este PR:
+
+---
+## Análisis con AccesibilityScanner
+
+Para validar la accesibilidad de la aplicación, se validaron todas las vistas que se desarrollaron en los diferentes roles (Coleccionista, Invitado). A continuación se muestran los resultados. De estos se tiene pocas observaciones asi que se detallara en las vistas que muestren sugerencias:
+
+![image](https://github.com/user-attachments/assets/61f30838-d9bc-4ee2-8bbd-c1fa370829e1)
+![image](https://github.com/user-attachments/assets/8d2d7b59-440d-4ba5-8741-3e97de2724df)
+
+
+### Vista Detalle Álbum:
+
+| ![image](https://github.com/user-attachments/assets/6d7da4e8-4af7-49e7-9b01-20334cbc0dbc) | ![image](https://github.com/user-attachments/assets/db493bc8-c08a-4f06-90b1-f485adaaf375) |
+
+
+### Vista Detalle Coleccionista:
+
+| ![image](https://github.com/user-attachments/assets/a930a353-9a85-4c09-a799-8e670af104a1) | ![image](https://github.com/user-attachments/assets/50f1f30a-2cc3-40cd-b3b7-4515ae635807) |
+
+
+### Vista Listado Álbumes como Coleccionista:
+
+| ![image](https://github.com/user-attachments/assets/0fdf22c0-6d2e-47f7-a057-3972deeec30d)| ![image](https://github.com/user-attachments/assets/3c8585d7-6d07-4c3b-af8e-b3b6d1396c0f) |
+
+
+### Vista Agregar Álbum:
+|  ![image](https://github.com/user-attachments/assets/5329f729-735d-4b6c-ba09-2d28dfe3bb22)| ![image](https://github.com/user-attachments/assets/487268c0-d206-4dc4-8ae4-0787c0b4a59c) |
+
+
+### vista Agregar Canción
+| ![image](https://github.com/user-attachments/assets/101c12d0-f5f1-4288-8c9f-c52f5a11d5f6)| ![image](https://github.com/user-attachments/assets/ffbb6242-74b2-4bc8-b342-88762df59df3) |
+
