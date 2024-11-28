@@ -97,6 +97,8 @@ Para el presupuesto, se cuentan con 300 créditos mensuales de la plataforma Bit
 | E2E          | No funcional            | Pruebas manuales con herramientas de perfilamiento | Validar que el tiempo de respuesta de las pantallas cumple con los criterios de desempeño aceptables. |
 | E2E          | No funcional            | Pruebas manuales con herramientas de perfilamiento | Evaluar el consumo de CPU y GPU durante operaciones intensivas, como animaciones o procesos largos. |
 | E2E          | No funcional            | Pruebas manuales con herramientas de perfilamiento | Validar que la aplicación gestiona correctamente el consumo de batería durante sesiones largas. |
+| E2E          | No funcional            | Monkey | Prueba de Exploracion Aleatoria para identificar errors |
+| E2E          | No funcional            | Firebase Test Lab | Prueba de Exploracion Sistematica para identificar errores |
 | Integración  | No funcional            | Pruebas manuales con herramientas de perfilamiento | Identificar oportunidades de micro-optimización en componentes individuales, como reducir llamadas innecesarias o mejorar bucles de procesamiento. |
 
 
