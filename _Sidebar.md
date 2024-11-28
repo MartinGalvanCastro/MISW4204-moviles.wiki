@@ -22,3 +22,4 @@
   - ### [Estrategia de Pruebas](Estrategia-de-Pruebas-S3)
   - ### [Micro-Optimizaciones](Micro-Optimizaciones-S3)
   - ### [Perfilamiento](Perfilamiento-S3)
+  - ### [Accesibilidad](Accesibilidad-S3)
