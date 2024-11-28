@@ -1,4 +1,6 @@
-## Los cambios para solucionar los errores de accesibilidad encontrados se encuentran en este PR:
+## Los cambios para solucionar los errores de accesibilidad encontrados se encuentran en este PR. Con el comentario respectivo de que error solucionan
+
+https://github.com/MartinGalvanCastro/MISW4204-moviles/pull/80
 
 ---
 ## Análisis con AccesibilityScanner
