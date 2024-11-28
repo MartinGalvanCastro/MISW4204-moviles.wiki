@@ -44,6 +44,7 @@ Para el presupuesto, se cuentan con 300 créditos mensuales de la plataforma Bit
 
 ## Distribución de Esfuerzo
 * Semana 7 - 8
+
 | Tarea | Esfuerzo |
 |-------|----------|
 | Implementar nuevos escenarios de prueba E2E | 8 Horas (2 horas/persona)|
