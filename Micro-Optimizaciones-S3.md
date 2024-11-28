@@ -28,5 +28,8 @@ Se revisó la implementación de cada view model con ayuda del Android Línter y
 La refactorización de las funciones `fetchCollectorAlbums` y `fetchPrizes` en `AlbumRepository` y `PrizeRepository` se centra en reemplazar el uso de .map y .mapNotNull con bucles explícitos que utilizan listas mutables para almacenar directamente los resultados exitosos. Este cambio mejora el uso de memoria al evitar la creación de colecciones intermedias durante las transformaciones, lo que puede ser significativo en escenarios donde las listas originales son grandes. En lugar de transformar toda la lista en un solo paso (como lo hace .map), el bucle explícito permite filtrar y transformar elementos de forma incremental, reduciendo la carga de memoria al procesar elementos uno por uno. Aunque el impacto es mínimo para listas pequeñas o medianas, esta estrategia optimiza el uso de memoria en aplicaciones con alta concurrencia o grandes volúmenes de datos, donde evitar duplicaciones innecesarias en la memoria se traduce en una mejora tangible del rendimiento.
 
 ### Uso de Cache & Local Storage
+
 Se definió el uso de un LRU Cache para almacenar la información más usada por los usuarios. Esto beneficia el desempeño y la experiencia de usuario en general, ya la mayoría de navegación es de una vista de catálogo a una vista de detalle, por lo que en algunas transiciones el caché maneja ya la información actualizada. Aunque ya se hacía uso de este, se añadió la posibilidad de que el caché pudiera almacenar el detalle de los coleccionistas
+
+Adicional a esto, se configuró la librería Coil3 para el manejo de caché de las imágenes, y se usan las funciones `rememberAsyncImagePainter` y `asyncImage` para evitar ANR's mientras renderiza la imagen y poder mantener estas en Cache
 
