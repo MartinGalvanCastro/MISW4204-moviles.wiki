@@ -4,6 +4,7 @@ El detalle completo de las micro optimizaciones se encuentra en el siguiente PR:
 
 - Se aplicaron buenas prácticas de programación como DRY (Dont Repeat Yourself), para poder reducir el código innecesario y poder aplicar micro-optimizaciones más centralizadas con un efecto más grande en la app. Ejemplo de esto puede ser la implementación de la función  `updateState` en el `BaseViewModel`, que es una función única que se encarga de actualizar de manera atómica cualquier actualización de estado de cualquier ViewModel
 
+- Se eliminaron imports que no usados en unos escenarios, además de configurar el linter para no permitir imports estrella y así evitar importar objetos que no se usan
 
 ## Operaciones de I/O
 
