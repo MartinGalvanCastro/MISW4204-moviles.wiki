@@ -1,4 +1,4 @@
-El detalle completo de las micro optimizaciones se encuentra en el siguiente PR: https://github.com/MartinGalvanCastro/MISW4204-moviles/pull/72/files
+El detalle completo de las micro optimizaciones se encuentra en el siguiente PR:https://github.com/MartinGalvanCastro/MISW4204-moviles/pull/81/files
 
 ## Cambios Generales:
 
