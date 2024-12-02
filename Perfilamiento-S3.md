@@ -6,7 +6,6 @@ Con el fin de optimizar el uso de red y mejorar el desempeño de la aplicación,
 | Referencia | CPU | GPU | RAM [GB] | Tipo |
 | ---------- | --- | ----| --- |  ---- |
 | Moto e13   | ocho núcleos 2xA75.1 + 6xA55.1 de 1,6 GHz    | ARM Mali-G57 MP1 de 650 MHz   | 2   |  Fisico |
-| Galaxy S24   | --- |  ---  | 8   |  Virtual|
 | Pixel 9 Pro   | Multi Core CPU - 4 Nucleos    | -----   | 2   |  Virtual |
 
 
@@ -21,9 +20,6 @@ Para realizar el perfilamiento, se hizo un recorrido por la app usando todas las
 ![image](https://github.com/user-attachments/assets/2c1d97fe-15a0-465b-b35a-0b31ff970643)
 
 
-### Galaxy S24
-
-
 ### Pixel 9 Pro
 
 ### Profiler
@@ -33,8 +29,6 @@ Para realizar el perfilamiento, se hizo un recorrido por la app usando todas las
 
 ### Moto e13
 ![image](https://github.com/user-attachments/assets/c7679691-89e9-48e0-9730-cb06af30a05b)
-
-
 
 ### Pixel 9 Pro
 ![Screenshot 2024-12-01 at 8 26 23 PM](https://github.com/user-attachments/assets/0738e0e9-2e1b-4d2d-95bf-8a2fe4a47f95)
