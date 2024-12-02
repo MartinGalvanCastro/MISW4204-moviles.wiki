@@ -23,9 +23,6 @@ Para realizar el perfilamiento, se hizo un recorrido por la app usando todas las
 
 ### Galaxy S24
 
-### Profiler
-![image](https://github.com/user-attachments/assets/10d35994-66c7-4e39-9e54-68ba910bd19b)
-
 
 ### Pixel 9 Pro
 
@@ -37,9 +34,6 @@ Para realizar el perfilamiento, se hizo un recorrido por la app usando todas las
 ### Moto e13
 ![image](https://github.com/user-attachments/assets/c7679691-89e9-48e0-9730-cb06af30a05b)
 
-
-### Galaxy S24
-![image](https://github.com/user-attachments/assets/9ad2a811-aa4a-47d7-b7c5-3791b19359d2)
 
 
 ### Pixel 9 Pro
